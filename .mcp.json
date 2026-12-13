@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "geo-optimizer": {
+      "command": "uvx",
+      "args": ["--from", "geo-optimizer-skill", "geo-mcp"],
+      "env": { "PYTHONUNBUFFERED": "1" }
+    },
+    "google-search-console": {
+      "command": "uvx",
+      "args": ["mcp-search-console"],
+      "env": { "GSC_OAUTH_CLIENT_SECRETS_FILE": "${GSC_OAUTH_CLIENT_SECRETS_FILE:-}" }
+    }
+  }
+}
